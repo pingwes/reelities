@@ -1,0 +1,50 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+crashlytics-build.properties
+
+# Unity3D generated meta files that should NOT be ignored are excluded above by not matching *.meta
+
+# Asset bundles / addressables
+*.unitypackage
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+
+# Captured splat assets (large binary, don't commit by default)
+/captures/*.ply
+/captures/*.splat
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env / secrets
+.env
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local
+.claude/
