@@ -5,10 +5,9 @@ This folder will hold the Unity project for the Quest 3 splat viewer.
 It's currently empty because creating a Unity project requires the Unity Hub GUI installer
 (can't be scripted headlessly). To set it up:
 
-1. Install Unity Hub: https://unity.com/download
-2. In Unity Hub, install **Unity 2022 LTS** with the **Android Build Support** module
-   (includes Android SDK/NDK + OpenJDK)
-3. In Unity Hub, create a new **3D (URP)** project with this exact folder
+1. Unity Hub is already installed; Unity 6 LTS (`6000.0.77f1`) with Android Build Support
+   is being installed via the Hub's headless CLI (see `docs/PLAN.md` Phase 0)
+2. In Unity Hub, create a new **3D (URP)** project with this exact folder
    (`unity-app/`) as its location
 4. Follow the rest of `docs/PLAN.md` Phase 0/1 to add the Meta XR SDK, OpenXR, and the
    UnityGaussianSplatting renderer

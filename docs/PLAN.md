@@ -15,18 +15,22 @@ Goal: record a short video → reconstruct it as a Gaussian Splat → view/walk 
   gsplat/Nerfstudio remains a later option if API costs/control become an issue — the Quest
   viewer doesn't care which pipeline produced the splat file, only that it's a standard
   `.ply`/`.splat` Gaussian Splat.
-- Engine: **Unity 2022 LTS** + Meta XR SDK + OpenXR
+- Engine: **Unity 6 LTS** (e.g. `6000.0.77f1` — 2022 LTS is no longer offered as an install
+  target) + Meta XR SDK + OpenXR
 - Splat renderer: [aras-p/UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting)
   (open source, actively maintained, has a path for mobile/standalone XR)
 
-## Phase 0 — Environment setup (manual, GUI installers — can't be automated headlessly)
+## Phase 0 — Environment setup
 
-1. Install **Unity Hub**: https://unity.com/download
-2. In Unity Hub, install **Unity 2022 LTS** (latest patch) with these modules:
-   - Android Build Support (required for Quest, which runs Android-based runtime)
-   - Android SDK & NDK Tools (usually bundled with Android Build Support)
-   - OpenJDK (bundled)
-3. Create a new Unity project (3D, URP template) inside `unity-app/` in this repo.
+1. **Unity Hub** — installed (via direct download from
+   `public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup-x64.exe`; the winget package manifest
+   for `Unity.UnityHub` had a broken hash as of this writing).
+2. **Unity 6 LTS editor** — installing `6000.0.77f1` with the Android Build Support module via
+   Unity Hub's headless CLI:
+   `"Unity Hub.exe" -- --headless install --version 6000.0.77f1 --module android -m android`
+   (Android module = Android SDK/NDK/OpenJDK, required since Quest runs an Android-based OS)
+3. Create a new Unity project (3D, URP template) inside `unity-app/` in this repo — this step
+   needs the Unity Hub GUI (project creation isn't exposed in the headless CLI).
 4. In Unity: `Window > Package Manager` → install:
    - **Meta XR All-in-One SDK** (via OpenUPM or Meta's package, or Asset Store)
    - **OpenXR Plugin** (via Package Manager, com.unity.xr.openxr)
